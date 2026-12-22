@@ -1,0 +1,14 @@
+{
+  "name": "Harsh Kumar",
+  "erpNumber": "00288",
+  "programme": "Bachelor of Technology (B.Tech)",
+  "branch": "Computer Science Engineering",
+  "university": "Rungta International Skills University, Bhilai",
+  "education": [
+    {"qualification": "Bachelor of Technology (B.Tech)", "details": "Computer Science Engineering · Rungta International Skills University, Bhilai", "status": "Currently pursuing"},
+    {"qualification": "Class 12", "details": "Jamshedpur Workers College"},
+    {"qualification": "Class 10", "details": "Saraswati English School"}
+  ],
+  "skills": ["HTML", "CSS", "JavaScript", "Problem Solving", "Programming Fundamentals"],
+  "about": "I am Harsh Kumar, a Bachelor of Technology student in Computer Science Engineering. I am interested in web development, programming and learning how technology can solve everyday problems. I enjoy practising new concepts and strengthening my technical and problem-solving skills."
+}
